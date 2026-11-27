@@ -1,0 +1,10 @@
+.dart_tool/
+.packages
+build/
+pubspec.lock
+.idea/
+.vscode/
+.DS_Store
+coverage/
+.agent-screens/
+.agent-pack-backups/
